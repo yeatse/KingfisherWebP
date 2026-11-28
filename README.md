@@ -54,7 +54,8 @@ To run the example project, clone the repo, and run `pod install` from the Examp
 
 ## Requirements
 
-iOS 12 or above
+- iOS 15+, tvOS 15+, macOS 12+, or watchOS 9+
+- Xcode 26+ (Swift 6.2+) when using Kingfisher 8.13 or later
 
 ## Installation
 
@@ -68,7 +69,7 @@ pod "KingfisherWebP"
 
 ### Swift Package Manager
 
-From Xcode 11, you can use [Swift Package Manager](https://swift.org/package-manager/) to add KingfisherWebP to your project. The "package repository url" of KingfisherWebP is `https://github.com/yeatse/KingfisherWebP.git`.
+Use [Swift Package Manager](https://swift.org/package-manager/) to add `https://github.com/yeatse/KingfisherWebP.git` to your project.
 
 ![SPM screenshot](spm_screenshot.png)
 

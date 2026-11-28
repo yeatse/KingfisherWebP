@@ -1,11 +1,11 @@
-// swift-tools-version:5.1
+// swift-tools-version:5.7
 // The swift-tools-version declares the minimum version of Swift required to build this package.
 
 import PackageDescription
 
 let package = Package(
     name: "KingfisherWebP",
-    platforms: [.iOS(.v13), .tvOS(.v13), .watchOS(.v6), .macOS(.v10_15)], 
+    platforms: [.iOS(.v15), .tvOS(.v15), .watchOS(.v9), .macOS(.v12)],
     products: [
         .library(name: "KingfisherWebP", targets: ["KingfisherWebP"])
     ],
@@ -16,13 +16,13 @@ let package = Package(
     targets: [
         .target(
             name: "KingfisherWebP",
-            dependencies: ["Kingfisher", "KingfisherWebP-ObjC"],
+            dependencies: [.product(name: "Kingfisher", package: "Kingfisher"), "KingfisherWebP-ObjC"],
             path: "Sources",
             exclude: ["KingfisherWebP-ObjC"]
         ),
         .target(
             name: "KingfisherWebP-ObjC",
-            dependencies: ["libwebp"]
+            dependencies: [.product(name: "libwebp", package: "libwebp-Xcode")]
         )
     ]
 )
